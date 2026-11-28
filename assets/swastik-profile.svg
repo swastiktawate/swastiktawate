@@ -282,7 +282,7 @@
   <!-- STAT 2: CONTRIBUTIONS -->
   <!-- STAT: CONTRIBUTIONS -->
   <g transform="translate(321, 0)">
-    <text x="0" y="485" class="stat-num" id="stat-contribs">453</text>
+    <text x="0" y="485" class="stat-num" id="stat-contribs">450</text>
     <text x="0" y="508" class="stat-lbl">CONTRIBUTIONS</text>
   </g>
 
@@ -303,7 +303,7 @@
   <!-- STAT 5: STARS -->
   <!-- STAT: STARS -->
   <g transform="translate(903, 0)">
-    <text x="0" y="485" class="stat-num" id="stat-stars">15</text>
+    <text x="0" y="485" class="stat-num" id="stat-stars">14</text>
     <text x="0" y="508" class="stat-lbl">STARS</text>
   </g>
 
