@@ -282,7 +282,7 @@
   <!-- STAT 2: CONTRIBUTIONS -->
   <!-- STAT: CONTRIBUTIONS -->
   <g transform="translate(321, 0)">
-    <text x="0" y="485" class="stat-num" id="stat-contribs">454</text>
+    <text x="0" y="485" class="stat-num" id="stat-contribs">455</text>
     <text x="0" y="508" class="stat-lbl">CONTRIBUTIONS</text>
   </g>
 
@@ -296,14 +296,14 @@
   <!-- STAT 4: ACTIVE STREAK -->
   <!-- STAT: STREAK -->
   <g transform="translate(716, 0)">
-    <text x="0" y="485" class="stat-num" id="stat-streak">44d</text>
+    <text x="0" y="485" class="stat-num" id="stat-streak">45d</text>
     <text x="0" y="508" class="stat-lbl">ACTIVE STREAK</text>
   </g>
 
   <!-- STAT 5: STARS -->
   <!-- STAT: STARS -->
   <g transform="translate(903, 0)">
-    <text x="0" y="485" class="stat-num" id="stat-stars">14</text>
+    <text x="0" y="485" class="stat-num" id="stat-stars">16</text>
     <text x="0" y="508" class="stat-lbl">STARS</text>
   </g>
 
